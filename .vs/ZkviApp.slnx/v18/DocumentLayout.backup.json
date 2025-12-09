@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|c:\\users\\hp_omen\\downloads\\zkviapp\\zkviapp\\views\\teams\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|solutionrelative:views\\teams\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|c:\\users\\hp_omen\\downloads\\zkviapp\\zkviapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|c:\\users\\hp_omen\\downloads\\zkviapp\\zkviapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|c:\\users\\hp_omen\\downloads\\zkviapp\\zkviapp\\views\\teams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|solutionrelative:views\\teams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|c:\\users\\hp_omen\\downloads\\zkviapp\\zkviapp\\views\\teams\\points.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|solutionrelative:views\\teams\\points.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|c:\\users\\hp_omen\\downloads\\zkviapp\\zkviapp\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|solutionrelative:models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|c:\\users\\hp_omen\\downloads\\zkviapp\\zkviapp\\views\\teams\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|solutionrelative:views\\teams\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|c:\\users\\hp_omen\\downloads\\zkviapp\\zkviapp\\controllers\\teamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B96A1775-3B93-9CD8-A28C-DB3ADE18E088}|ZkviApp.csproj|solutionrelative:controllers\\teamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 226,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Points.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Teams\\Points.cshtml",
+              "RelativeDocumentMoniker": "Views\\Teams\\Points.cshtml",
+              "ToolTip": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Teams\\Points.cshtml",
+              "RelativeToolTip": "Views\\Teams\\Points.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T15:29:52.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBAAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T12:28:13.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Teams\\Add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Teams\\Add.cshtml",
+              "ToolTip": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Teams\\Add.cshtml",
+              "RelativeToolTip": "Views\\Teams\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T12:54:35.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Teams\\Update.cshtml",
+              "RelativeDocumentMoniker": "Views\\Teams\\Update.cshtml",
+              "ToolTip": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Teams\\Update.cshtml",
+              "RelativeToolTip": "Views\\Teams\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T16:23:41.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TeamsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Controllers\\TeamsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TeamsController.cs",
+              "ToolTip": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Controllers\\TeamsController.cs",
+              "RelativeToolTip": "Controllers\\TeamsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:58:47.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "Models\\Team.cs",
+              "ToolTip": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Models\\Team.cs",
+              "RelativeToolTip": "Models\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T09:54:02.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 174,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\wwwroot\\css\\site.css*",
+              "RelativeToolTip": "wwwroot\\css\\site.css*",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T12:31:02.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Teams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Teams\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP_OMEN\\Downloads\\ZkviApp\\ZkviApp\\Views\\Teams\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Teams\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T12:54:48.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

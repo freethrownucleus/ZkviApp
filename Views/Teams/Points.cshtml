@@ -1,0 +1,56 @@
+﻿@model ZkviApp.Models.Team
+
+<div class="container">
+    <h2>Unesi bodove za određenu ekipu</h2>
+    <form asp-action="Points" method="post">
+        @Html.AntiForgeryToken()
+
+        <div class="mb-3">
+            <label asp-for="Id" class="form-label">Ekipa</label>
+            <select asp-for="Id" class="form-control" asp-items="ViewBag.Teams">
+                <option value="">-- Odaberi ekipu --</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label for="Round" class="form-label">Kolo</label>
+            <select id="Round" name="Round" class="form-control">
+                <option value="">-- Odaberi kolo --</option>
+                <option value="1">1.</option>
+                <option value="2">2.</option>
+                <option value="3">3.</option>
+                <option value="4">4.</option>
+                <option value="5">5.</option>
+                <option value="6">6.</option>
+                <option value="7">7.</option>
+                <option value="8">8.</option>
+                <option value="9">9.</option>
+                <option value="10">10.</option>
+                <option value="11">11.</option>
+                <option value="12">12.</option>
+                <option value="13">13.</option>
+                <option value="14">14.</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label for="PointsScored" class="form-label">Broj bodova</label>
+            <select id="PointsScored" name="PointsScored" class="form-control">
+                <option value="">-- Odaberi broj bodova --</option>
+                <option value="12">12</option>
+                <option value="10">10</option>
+                <option value="8">8</option>
+                <option value="7">7</option>
+                <option value="6">6</option>
+                <option value="5">5</option>
+                <option value="4">4</option>
+                <option value="3">3</option>
+                <option value="2">2</option>
+                <option value="1">1</option>
+                <option value="0">0</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Potvrdi</button>
+    </form>
+</div>

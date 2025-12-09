@@ -1,0 +1,59 @@
+﻿@model List<ZkviApp.Models.Team>
+
+@{
+    var lowestDict = ViewBag.LowestIndexes as Dictionary<int, HashSet<int>> ?? new Dictionary<int, HashSet<int>>();
+    var totalsDict = ViewBag.AdjustedTotals as Dictionary<int, int> ?? new Dictionary<int, int>();
+}
+
+<h2>Poredak ekipa nakon 12. kola</h2>
+
+<div class="container">
+    <table class="table table-striped">
+        <thead>
+            <tr id="header-row">
+                <th>Pozicija</th>
+                <th>Ime ekipe</th>
+
+                @for (int i = 1; i <= 14; ++i)
+                {
+                    <th>@i. kolo</th>
+                }
+
+                <th>Ukupno bodova</th>
+
+            </tr>
+        </thead>
+
+        <tbody>
+            @{
+                int pos = 1;
+            }
+            
+            @foreach (var team in Model)
+            {
+                var lowest = lowestDict.ContainsKey(team.Id) ? lowestDict[team.Id] : new HashSet<int>();
+                <tr>
+                    <td>@pos.</td>
+                    <td>@team.Name</td>
+
+                    @for (int i = 0; i < 14; ++i)
+                    {
+                        var css = lowest.Contains(i) ? "lowest-score" : "";
+                        <td class="@css">
+                            @(team.Points != null && team.Points.Count > i ? team.Points[i].ToString() : "0")
+                        </td>
+                    }
+
+                    <td>
+                        <strong>@(totalsDict.ContainsKey(team.Id) ? totalsDict[team.Id] : (team.Points != null ? team.Points.Sum() : 0))</strong>
+                    </td>
+                </tr>
+
+                pos++;
+            }
+
+        </tbody>
+
+    </table>
+</div>
+

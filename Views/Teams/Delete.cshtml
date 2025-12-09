@@ -1,0 +1,17 @@
+﻿@model ZkviApp.Models.Team
+
+<div class="container">
+    <h2>Obriši ekipu</h2>
+    <form asp-action="Delete" method="post">
+        @Html.AntiForgeryToken()
+
+        <div class="mb-3">
+            <label asp-for="Id" class="form-label">Ekipa</label>
+            <select asp-for="Id" class="form-control" asp-items="ViewBag.Teams">
+                <option value="">-- Odaberi ekipu --</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn">Obriši</button>
+    </form>
+</div>

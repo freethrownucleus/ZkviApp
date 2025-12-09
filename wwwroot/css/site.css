@@ -1,0 +1,97 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background-image: url('/images/zkvi-background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #f2a36c;
+    color: white;
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+footer {
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    background-color: white;
+    text-align: center;
+}
+
+table, th, td {
+    margin-top: 20px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.btn {
+    background-color: white;
+    color: black;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+.lowest-score { 
+    color: #d50000 !important;            
+    font-weight: 600;
+}
+
+.main-page {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.main-page-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+header {
+    width: 100%;
+}
+
+.navbar-nav {
+    gap: 3rem;
+}

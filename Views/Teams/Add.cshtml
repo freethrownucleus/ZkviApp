@@ -1,0 +1,15 @@
+﻿@model ZkviApp.Models.Team
+
+<div class="container">
+    <h2>Dodaj ekipu</h2>
+    <form asp-action="Add" method="post">
+        @Html.AntiForgeryToken()
+
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label">Ime ekipe</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn">Dodaj ekipu</button>
+    </form>
+</div>
